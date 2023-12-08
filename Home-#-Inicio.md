@@ -26,3 +26,5 @@ El Tracker tiene como características:
 - Conectarse por TNC2 o KISS TNC por Bluetooth con Teléfonos Android y APRSDroid o por BLE con iPhones y la app / sitio APRS.fi 
 - Usar una frecuencia de CPU de 80Mhz para bajar aun mas el consumo de corriente.
 - Todos los beacons de GPS son codificados para disminuir tiempo de transición y uso de RF/LoRa.
+
+[Config Tracker](https://github.com/richonguzman/LoRa_APRS_Tracker/wiki/2.-Tracker-Configuration--%23--Configuraci%C3%B3n-del-Tracker)
