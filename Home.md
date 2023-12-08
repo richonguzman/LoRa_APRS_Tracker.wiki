@@ -27,4 +27,4 @@ El Tracker tiene como características:
 - Usar una frecuencia de CPU de 80Mhz para bajar aun mas el consumo de corriente.
 - Todos los beacons de GPS son codificados para disminuir tiempo de transición y uso de RF/LoRa.
 
-## [Next / Siguiente - Config Tracker](https://github.com/richonguzman/LoRa_APRS_Tracker/wiki/2.-Tracker-Configuration--%23--Configuraci%C3%B3n-del-Tracker)
+## [Next / Siguiente - Installation Guide / Guia de Instalación ](https://github.com/richonguzman/LoRa_APRS_Tracker/wiki/1.-Installation-Guide-%23-Guia-de-Instalaci%C3%B3n)
