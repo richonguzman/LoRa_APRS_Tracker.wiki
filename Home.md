@@ -10,9 +10,9 @@ So far this tracker has the ability to:
 - Connect over TNC2 or KISS TNC with Bluetooth to Android Phones and APRSDroid and over BLE with iPhones to use APRS.fi app.
 - use 80Mhz as CPU freq, to have lower current consumption.
 - All GPS beacons/packet are encoded for less time on RF/LoRa Tx.
-<br/>
+
 ---------------------------------------------------------
-<br/>
+
 Bienvenidos al LoRa_APRS_Tracker Wiki (de Richonguzman / CA2RXU)!
 
 Este firmware del Tracker se ha creado con la principal idea de tener todas las funcionalidades del APRS tradicional (comúnmente por VHF) pero agregando nuevas funcionalidades y mejoras gracias a nuevas tecnologías disponibles.
