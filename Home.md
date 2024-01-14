@@ -18,12 +18,12 @@ Bienvenidos al LoRa_APRS_Tracker Wiki (de Richonguzman / CA2RXU)!
 Este firmware del Tracker se ha creado con la principal idea de tener todas las funcionalidades del APRS tradicional (comúnmente por VHF) pero agregando nuevas funcionalidades y mejoras gracias a nuevas tecnologías disponibles.
 
 El Tracker tiene como características:
-- Enviar y Recibir mensajes y tramas de APRS.
-- Consulta de Clima (Weather Report).
+- Enviar, Recibir mensajes y tramas de APRS.
+- Consulta meteorológica (Weather Report).
 - Escuchar a otros Trackers cercanos.
-- Cambiar en configuración el displayMode para apagar la pantalla Oled o incluso el modulo GPS, todo para ahorro de energy.
-- Conectarse por TNC2 o KISS TNC por Bluetooth con Teléfonos Android y APRSDroid o por BLE con iPhones y la app / sitio APRS.fi 
-- Usar una frecuencia de CPU de 80Mhz para bajar aun mas el consumo de corriente.
-- Todos los beacons de GPS son codificados para disminuir tiempo de transición y uso de RF/LoRa.
+- Cambiar en configuración el displayMode para apagar la pantalla Oled o incluso el modulo GPS, todo para ahorro de batería.
+- Conectarse por TNC2 o KISS TNC por Bluetooth con Teléfonos Android para la aplicación APRSDroid o por BLE con iPhones y la aplicación sitio APRS.fi 
+- El uso de una frecuencia de CPU de 80Mhz para bajar aún mas el consumo de energía
+- Todas las balizas del GPS son codificados para disminuir tiempo de transición y uso de RF/LoRa.
 
 ## [Next / Siguiente - Installation Guide / Guia de Instalación ](https://github.com/richonguzman/LoRa_APRS_Tracker/wiki/01.-Installation-Guide-%23-Guia-de-Instalacion)
