@@ -16,11 +16,11 @@ TTGO T-Beam v1 SX1268 : [Aliexpress](https://s.click.aliexpress.com/e/_DnBT0b7)
 
 ____________________________________________
 
-TTGO - Lora32 v2.1 TNC : [Aliexpress](https://s.click.aliexpress.com/e/_DkFsTJf)
+TTGO - Lora32 v2.1 TNC : [Aliexpress](https://s.click.aliexpress.com/e/_DkFsTJf) , [Lilygo](https://www.lilygo.cc/products/lora3?bg_ref=M1lDRSwoKN)
 
 ____________________________________________
 
-TTGO - Lora32 v2.1 : [Aliexpress](https://s.click.aliexpress.com/e/_DkFsTJf)
+TTGO - Lora32 v2.1 : [Aliexpress](https://s.click.aliexpress.com/e/_DkFsTJf) , [Lilygo](https://www.lilygo.cc/products/lora3?bg_ref=M1lDRSwoKN)
 
 NEO6Mv2 GPS : [Aliexpress](https://s.click.aliexpress.com/e/_DB5P25B)
 
