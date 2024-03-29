@@ -8,7 +8,7 @@ TTGO T-Beam v1.2 : [Aliexpress](https://s.click.aliexpress.com/e/_DD6typJ)
 
 TTGO T-Beam v1.2 SX1262 : [Aliexpress](https://s.click.aliexpress.com/e/_DC5rF0t)
 
-TTGO T-Beam SUPREME V3 : [Aliexpress](https://s.click.aliexpress.com/e/_DDfOnkt)
+TTGO T-Beam SUPREME V3 : [Aliexpress](https://s.click.aliexpress.com/e/_DDfOnkt) , [Lilygo](https://www.lilygo.cc/products/softrf-t-beamsupreme?bg_ref=M1lDRSwoKN)
 
 TTGO T-Beam v1.0 or v1.1 : [Aliexpress](https://s.click.aliexpress.com/e/_DD6typJ)
 
