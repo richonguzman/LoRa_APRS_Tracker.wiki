@@ -26,7 +26,7 @@ NEO6Mv2 GPS : [Aliexpress](https://s.click.aliexpress.com/e/_DB5P25B)
 
 ____________________________________________
 
-HELTEC Wireless Tracker : [Aliexpress](https://s.click.aliexpress.com/e/_DCWIUad)
+HELTEC Wireless Tracker : [Aliexpress](https://s.click.aliexpress.com/e/_DCWIUad) , [Aliexpress](https://s.click.aliexpress.com/e/_Dll9BkH)
 
 HELTEC Wifi LoRa32 V3 : [Aliexpress](https://s.click.aliexpress.com/e/_DkubIbb)
 
