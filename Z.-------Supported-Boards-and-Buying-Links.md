@@ -6,7 +6,7 @@ ____________________________________________
 
 TTGO T-Beam v1.2 : [Aliexpress](https://s.click.aliexpress.com/e/_DD6typJ) , [Lilygo](https://www.lilygo.cc/products/t-beam-v1-1-esp32-lora-module?bg_ref=M1lDRSwoKN)
 
-TTGO T-Beam v1.2 SX1262 : [Aliexpress](https://s.click.aliexpress.com/e/_DC5rF0t) , [Lilygo](https://www.lilygo.cc/products/t-beam-v1-1-esp32-lora-module?bg_ref=M1lDRSwoKN)
+TTGO T-Beam v1.2 SX1262 : [Aliexpress](https://s.click.aliexpress.com/e/_DC5rF0t) , [Lilygo](https://www.lilygo.cc/products/t-beam-softrf?bg_ref=M1lDRSwoKN)
 
 TTGO T-Beam SUPREME V3 : [Aliexpress](https://s.click.aliexpress.com/e/_DDfOnkt) , [Lilygo](https://www.lilygo.cc/products/softrf-t-beamsupreme?bg_ref=M1lDRSwoKN)
 
