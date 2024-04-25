@@ -14,7 +14,7 @@ TTGO T-Beam v1.0 or v1.1 : [Aliexpress](https://s.click.aliexpress.com/e/_DD6typ
 
 TTGO T-Beam v1 SX1268 : [Aliexpress](https://s.click.aliexpress.com/e/_DnBT0b7) , [Lilygo](https://www.lilygo.cc/products/t-beam-v1-1-esp32-lora-module?bg_ref=M1lDRSwoKN)
 
-TTGO T-DECK (with LoRa) : [Aliexpress](https://s.click.aliexpress.com/e/_DcQYGD1) , [Lilygo](https://www.lilygo.cc/products/t-deck?bg_ref=M1lDRSwoKN)
+TTGO T-DECK (with LoRa) : [Aliexpress](https://s.click.aliexpress.com/e/_DcQYGD1) , [Lilygo](https://www.lilygo.cc/products/t-deck?bg_ref=M1lDRSwoKN) , [Lilygo [EU]](https://www.lilygo.cc/products/t-deck-de?bg_ref=M1lDRSwoKN)
 
 ____________________________________________
 
