@@ -8,7 +8,7 @@ hola
 _________________________________________________________
 # BME280 BMP280 BME680 Si7021
 
-hola
+[Adding Wx Modules Wiki](https://github.com/richonguzman/LoRa_APRS_Tracker/wiki/103.-Adding-BME280_BMP280_BME680_Si7021)
 
 _________________________________________________________
 # Keyboard
