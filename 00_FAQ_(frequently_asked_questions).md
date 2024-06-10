@@ -13,4 +13,11 @@ hola
 _________________________________________________________
 # Keyboard
 
-hola
+[Adding Keyboard Wiki](https://github.com/richonguzman/LoRa_APRS_Tracker/wiki/100.Adding-Keyboard)
+
+
+_________________________________________________________
+# Led Notification
+
+[Adding Leds Wiki](https://github.com/richonguzman/LoRa_APRS_Tracker/wiki/101.Adding-External-Leds)
+
