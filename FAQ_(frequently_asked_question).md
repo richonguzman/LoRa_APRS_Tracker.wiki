@@ -2,9 +2,12 @@
 
 
 *** GPS
+hola
 
 
 *** BME280 BMP280 BME680 Si7021
+hola
 
 
 *** Keyboard
+hola
