@@ -1,6 +1,6 @@
 Welcome to the (Richonguzman / CA2RXU) LoRa_APRS_Tracker wiki!
 
-This tracker firmware is build upon the idea to get all the functionality of the traditional VHF APRS but with a few improvements based on new technology available.
+This tracker firmware is build upon the idea to get all of the functionality of the traditional VHF APRS, but with a few improvements based on new technology available.
 
 So far this tracker has the ability to:
 - Send and Receive Messages and APRS packets.
