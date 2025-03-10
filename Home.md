@@ -27,3 +27,5 @@ El Tracker tiene como características:
 - Todas las balizas del GPS son codificados para disminuir tiempo de transición y uso de RF/LoRa.
 
 ## [Next / Siguiente - Installation Guide / Guia de Instalación ](https://github.com/richonguzman/LoRa_APRS_Tracker/wiki/01.-Installation-Guide-%23-Guia-de-Instalacion)
+
+
